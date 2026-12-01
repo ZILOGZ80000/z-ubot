@@ -43,12 +43,12 @@
 
 
 ### Если нашел баг или есть идея какую функцию добавить пиши в https://t.me/humans_i_am_not_human-->
-# Z-ubot
+# =-=-= Z-ubot =-=-=
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Version](https://img.shields.io/badge/Version-1.2-green)
 ### Легкий юзербот на telethon с поддержкой модулей
 
-## Функции
+## =-= Функции =-=
 ### Автоматические мини игры (из стикеров)
 ```
 Лесенка:   | !f1  [текст]
@@ -74,7 +74,7 @@ RU -> EN:  | !f8  [текст]
 ```
 Стикеры: [тык](https://t.me/addstickers/KotiVoiteliKVshniciIgry), [тык2](https://t.me/addstickers/aeshliemini_by_fStikBot)
 
-## Модули
+## =-= Модули =-=
 ```
 Запуск:   | !load [модуль]
 Стоп:     | !unload [модуль]
@@ -87,7 +87,7 @@ RU -> EN:  | !f8  [текст]
 #### Как писать модули? [Рассказано тут, точнее будет рассказано](HOW_TO_WRITE_MODULES.md)
 
 
-## Скриншоты
+## =-= Скриншоты =-=
 <div>
 <img src="img/screen1.jpg" width="110" height="200"><img src="img/screen2.jpg" width="90" height="200"><img src="img/screen3.jpg" width="130" height="200">
 
@@ -98,7 +98,7 @@ RU -> EN:  | !f8  [текст]
 <!--
 ![1](img/screen1.jpg) ![2](img/screen2.jpg) ![3](img/screen3.jpg) ![4](img/screen4.jpg) ![5](img/screen5.jpg) ![6](img/screen6.jpg) ![7](img/screen6.jpg) -->
 
-## Установка
+## =-= Установка =-=
 0. Скачайте Python
 1. Склонируйте репозиторий
 2. Установите библиотеки: `pip3 install telethon deep-translator`
