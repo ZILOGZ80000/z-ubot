@@ -106,7 +106,7 @@ with TelegramClient('name',ai, ah, device_model="Desktop",system_version="Window
     @client.on(events.NewMessage(pattern=r"^(?:UB31°|!f3) "))
     async def f3(event):
         if await chek_me(event, client): return 
-        w = re.sub(r"^(?:UBF13°|!f3)\s+", "", event.raw_text)
+        w = re.sub(r"^(?:UBF3°|!f3)\s+", "", event.raw_text)
         
         w = paste_cherez_1(w," ")
         await event.edit(w)
@@ -129,7 +129,7 @@ with TelegramClient('name',ai, ah, device_model="Desktop",system_version="Window
     @client.on(events.NewMessage(pattern=r"^(?:UBF6°|!f6) "))
     async def f6(event):
         if await chek_me(event, client): return 
-        w = re.sub(r"^(?:UBF6°|!f16)\s+", "", event.raw_text)
+        w = re.sub(r"^(?:UBF6°|!f6)\s+", "", event.raw_text)
         w = re.sub(r'[^0-9+\-*/().\s]', '', w)
         try:
             w = str(eval(w, {"__builtins__": None}, {}))
@@ -208,7 +208,7 @@ with TelegramClient('name',ai, ah, device_model="Desktop",system_version="Window
     @client.on(events.NewMessage(pattern=r"^(?:UBF14°|!f14) "))
     async def f14(event):
         if await chek_me(event, client): return 
-        w = re.sub(r"^(?:UBF13°|!f13)\s+", "", event.raw_text)
+        w = re.sub(r"^(?:UBF14°|!f14)\s+", "", event.raw_text)
         w = w.split(" ")
         amogus =  ["_____ඩා",
                    "____ඩා_",
