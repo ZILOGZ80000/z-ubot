@@ -44,7 +44,7 @@
 
 ### Если нашел баг или есть идея какую функцию добавить пиши в https://t.me/humans_i_am_not_human-->
 # Z-ubot
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-MIT-blue)
 ![Version](https://img.shields.io/badge/Version-1.2-green)
 ### Легкий юзербот на telethon с поддержкой модулей
 
